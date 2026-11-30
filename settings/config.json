@@ -1,0 +1,14 @@
+{
+  "trainer": "Yu-Gi-Oh! Master Duel",
+  "version": "v2.6.4",
+  "buildId": "464293dc",
+  "platform": "Steam / Epic / Windows x64",
+  "autoBackupSaves": true,
+  "hotkeys": {
+    "NUMPAD1": "Toggle Unlimited Health",
+    "NUMPAD2": "Toggle Stamina / Energy",
+    "NUMPAD3": "Inventory / Currency Multiplier (2x)",
+    "NUMPAD4": "Instant Cooldowns",
+    "INSERT": "Toggle Overlay UI"
+  }
+}
