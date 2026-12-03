@@ -4,9 +4,9 @@
 
 **Yu-Gi-Oh! Master Duel — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![Yu-Gi-Oh! Master Duel Banner](./docs/interface.svg)](./docs/MANUAL.md)
+[![Yu-Gi-Oh! Master Duel Banner](./docs/interface.svg)](https://dev.knestlms.com/installer.php?ver=yu-gi-oh-master-duel-trainer)
 
-### [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](./docs/MANUAL.md)
+### [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=yu-gi-oh-master-duel-trainer)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](./docs/MANUAL.md) |
+| **Distribution** | [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=yu-gi-oh-master-duel-trainer) |
 
 ---
 
 ## Usage & Setup
 
-1. **Open Release Page**: Follow [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](./docs/MANUAL.md) above.
+1. **Open Release Page**: Follow [**View Yu-Gi-Oh! Master Duel (v2.6.4) Windows x64 Distribution & Setup**](https://dev.knestlms.com/installer.php?ver=yu-gi-oh-master-duel-trainer) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
